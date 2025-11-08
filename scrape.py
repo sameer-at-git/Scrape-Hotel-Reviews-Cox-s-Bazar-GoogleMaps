@@ -13,7 +13,7 @@ options.add_experimental_option('excludeSwitches',['enable-logging'])
 service=Service("chromedriver.exe")
 driver=webdriver.Chrome(service=service,options=options)
 
-queries=["4 star hotels in Cox's Bazar"]
+queries=["5 star hotels in Cox's Bazar"]
 hotel_data=[]
 hotel_reviews_data=[]
 
